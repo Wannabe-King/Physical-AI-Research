@@ -1,22 +1,22 @@
 # Week 1 Day-by-Day Starter Checklist
 
 - **Day 1 — Setup & Big Picture**
-  - [ ] **Person A:** Read 2–3 beginner Physical AI explainers (e.g., NVIDIA intro posts) to understand how major players define the space.
-  - [ ] **Person B:** Browse *The Robot Report* and *IEEE Spectrum Robotics* recent stories; note 5 real-world deployments mentioned.
+  - [ ] **Ritesh:** Read 2–3 beginner Physical AI explainers (e.g., NVIDIA intro posts) to understand how major players define the space.
+  - [ ] **Priyanshu:** Browse *The Robot Report* and *IEEE Spectrum Robotics* recent stories; note 5 real-world deployments mentioned.
   - [ ] **Sync:** Create shared glossary doc; log first 5–8 unfamiliar terms in plain English.
 - **Day 2 — The 5 System Parts**
-  - [ ] **Person A:** Find 1 concrete real-world example each for **Body**, **Senses**, and **Practice Field** (simulation).
-  - [ ] **Person B:** Find 1 concrete real-world example each for **Brain** (AI models) and **Control Room** (fleet mgmt / teleoperation).
+  - [ ] **Ritesh:** Find 1 concrete real-world example each for **Body**, **Senses**, and **Practice Field** (simulation).
+  - [ ] **Priyanshu:** Find 1 concrete real-world example each for **Brain** (AI models) and **Control Room** (fleet mgmt / teleoperation).
   - [ ] **Sync:** Combine examples into one short diagram/list showing how the 5 parts connect.
 - **Day 3 — Real Deployments vs. Demos**
-  - [ ] **Person A:** Watch 3–4 unglamorous videos of working warehouse, factory, or inspection robots (skip humanoid promo reels).
-  - [ ] **Person B:** Listen to 1 episode (or 40 min) of *The Robot Report Podcast* or *Sense Think Act* covering real deployments.
+  - [ ] **Ritesh:** Watch 3–4 unglamorous videos of working warehouse, factory, or inspection robots (skip humanoid promo reels).
+  - [ ] **Priyanshu:** Listen to 1 episode (or 40 min) of *The Robot Report Podcast* or *Sense Think Act* covering real deployments.
   - [ ] **Sync:** List 3 clues that separate a working product from a staged demo.
 - **Day 4 — Player Landscape & Early Failure Signals**
-  - [ ] **Person A:** Map 3–4 notable companies in each player bucket (robot makers, chip/platform giants, AI brain labs, software/control-room startups).
-  - [ ] **Person B:** Search `"why robotics startups fail"` / `"robotics startup postmortem"`; read 2–3 failure stories and list root causes.
+  - [ ] **Ritesh:** Map 3–4 notable companies in each player bucket (robot makers, chip/platform giants, AI brain labs, software/control-room startups).
+  - [ ] **Priyanshu:** Search `"why robotics startups fail"` / `"robotics startup postmortem"`; read 2–3 failure stories and list root causes.
   - [ ] **Sync:** Compare big-player dominance vs. common startup traps.
 - **Day 5 — Week 1 Synthesis**
-  - [ ] **Person A:** Clean up shared glossary to 15–20 crisp plain-English entries.
-  - [ ] **Person B:** Draft half-page `"Physical AI in 5 minutes"` summary from Days 1–4 logs.
+  - [ ] **Ritesh:** Clean up shared glossary to 15–20 crisp plain-English entries.
+  - [ ] **Priyanshu:** Draft half-page `"Physical AI in 5 minutes"` summary from Days 1–4 logs.
   - [ ] **Sync:** Review both outputs, verify Week 1 checklist is met, lock Week 2 industry assignments.
