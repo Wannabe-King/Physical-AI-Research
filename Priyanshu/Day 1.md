@@ -1,14 +1,6 @@
 ## Task: Browse _The Robot Report_ and _IEEE Spectrum Robotics_ recent stories; note 4-5 real-world deployments mentioned.
 
-### 1. [Robot / Company Name] — [Industry]
-
-- **Source:** [Article title + URL]
-- **Who is using it (Customer/Site):**
-- **What job it actually does:** (1–2 lines, plain English)
-- **Scale / proof it's real:** (e.g., "50 units across 3 warehouses", "running 24/7 since...")
-- **Evidence Tier:** T1 (hard deployment data/buyer quote) / T2 (engineering detail) / T3 (vendor PR only)
-- **Any catch or limit mentioned?** (e.g., "needs human help when...", "pilot only", "special setup required")
-- **Unfamiliar terms:**
+---
 
 ### 1. Agility's Digit Humonoid — Logistics
 
