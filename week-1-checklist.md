@@ -2,7 +2,7 @@
 
 - **Day 1 — Setup & Big Picture**
   - [ ] **Ritesh:** Read 2–3 beginner Physical AI explainers (e.g., NVIDIA intro posts) to understand how major players define the space.
-  - [ ] **Priyanshu:** Browse *The Robot Report* and *IEEE Spectrum Robotics* recent stories; note 5 real-world deployments mentioned.
+  - [x] **Priyanshu:** Browse *The Robot Report* and *IEEE Spectrum Robotics* recent stories; note 5 real-world deployments mentioned.
   - [ ] **Sync:** Create shared glossary doc; log first 5–8 unfamiliar terms in plain English.
 - **Day 2 — The 5 System Parts**
   - [ ] **Ritesh:** Find 1 concrete real-world example each for **Body**, **Senses**, and **Practice Field** (simulation).
