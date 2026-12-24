@@ -48,6 +48,6 @@
 
 ---
 
-### How the 5 System Parts Connect (for Sync with Ritesh)
+### How the 5 System Parts Connect
 
 `Practice Field (Sim)` trains & tests → `Body` + `Senses` (cameras/sensors on hardware) perceive the world → **`Brain`** (e.g., Gemini ER + lower-level controllers) decides & executes the next physical action → **`Control Room`** (e.g., Waymo Fleet Response / Agility Arc) coordinates the fleet, connects to company systems, monitors health, and calls a human when the Brain gets stuck.
