@@ -1,17 +1,17 @@
 # Week 1 Day-by-Day Starter Checklist
 
 - **Day 1 — Setup & Big Picture**
-  - [ ] **Ritesh:** Read 2–3 beginner Physical AI explainers (e.g., NVIDIA intro posts) to understand how major players define the space.
+  - [x] **Ritesh:** Read 2–3 beginner Physical AI explainers (e.g., NVIDIA intro posts) to understand how major players define the space.
   - [x] **Priyanshu:** Browse *The Robot Report* and *IEEE Spectrum Robotics* recent stories; note 5 real-world deployments mentioned.
-  - [ ] **Sync:** Create shared glossary doc; log first 5–8 unfamiliar terms in plain English.
+  - [x] **Sync:** Create shared glossary doc; log first 5–8 unfamiliar terms in plain English.
 - **Day 2 — The 5 System Parts**
-  - [ ] **Ritesh:** Find 1 concrete real-world example each for **Body**, **Senses**, and **Practice Field** (simulation).
-  - [ ] **Priyanshu:** Find 1 concrete real-world example each for **Brain** (AI models) and **Control Room** (fleet mgmt / teleoperation).
-  - [ ] **Sync:** Combine examples into one short diagram/list showing how the 5 parts connect.
+  - [x] **Ritesh:** Find 1 concrete real-world example each for **Body**, **Senses**, and **Practice Field** (simulation).
+  - [x] **Priyanshu:** Find 1 concrete real-world example each for **Brain** (AI models) and **Control Room** (fleet mgmt / teleoperation).
+  - [x] **Sync:** Combine examples into one short diagram/list showing how the 5 parts connect.
 - **Day 3 — Real Deployments vs. Demos**
-  - [ ] **Ritesh:** Watch 3–4 unglamorous videos of working warehouse, factory, or inspection robots (skip humanoid promo reels).
-  - [ ] **Priyanshu:** Listen to 1 episode (or 40 min) of *The Robot Report Podcast* or *Sense Think Act* covering real deployments.
-  - [ ] **Sync:** List 3 clues that separate a working product from a staged demo.
+  - [x] **Ritesh:** Watch 3–4 unglamorous videos of working warehouse, factory, or inspection robots (skip humanoid promo reels).
+  - [x] **Priyanshu:** Listen to 1 episode (or 40 min) of *The Robot Report Podcast* or *Sense Think Act* covering real deployments.
+  - [x] **Sync:** List 3 clues that separate a working product from a staged demo.
 - **Day 4 — Player Landscape & Early Failure Signals**
   - [ ] **Ritesh:** Map 3–4 notable companies in each player bucket (robot makers, chip/platform giants, AI brain labs, software/control-room startups).
   - [ ] **Priyanshu:** Search `"why robotics startups fail"` / `"robotics startup postmortem"`; read 2–3 failure stories and list root causes.
