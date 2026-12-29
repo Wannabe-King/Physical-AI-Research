@@ -51,3 +51,17 @@
 ### How the 5 System Parts Connect
 
 `Practice Field (Sim)` trains & tests → `Body` + `Senses` (cameras/sensors on hardware) perceive the world → **`Brain`** (e.g., Gemini ER + lower-level controllers) decides & executes the next physical action → **`Control Room`** (e.g., Waymo Fleet Response / Agility Arc) coordinates the fleet, connects to company systems, monitors health, and calls a human when the Brain gets stuck.
+
+---
+
+### Bonus Side Note — Fleet Charging & Energy (Control Room / Fleet Ops)
+
+- **Source:** [Why Opportunity Charging is Winning as Robot Fleets Scale](https://www.youtube.com/watch?v=dxWzsHfu_sc&list=PL-s32As7amHo8mA4j1rIlSyQ79Rqm2bk0&index=6&t=26s)
+- **Company:** **WiBotic** — wireless charging hardware for mobile robots/machines + **fleet energy-management software**.
+- **Takeaway:** CEO Ben Waters says companies aren't switching from contact-based docks just for wireless convenience — they want **opportunity charging** built naturally into the robot's normal workflow.
+- **Evidence Tier:** **T2** (operational/deployment trend) + **T3** (vendor CEO framing on his own product category).
+- **Unfamiliar terms:**
+  - **Opportunity charging:** Topping up a robot's battery in short bursts during natural workflow pauses (e.g., sitting idle 10 sec at a station) instead of pulling it off-shift for a long charge.
+  - **Fleet energy-management software:** Software that tracks battery health, charging schedules, and power allocation across a whole robot fleet.
+  - **Battery age / swap detection software:** Software that flags degrading batteries early and coordinates replacements before robots stall mid-shift.
+

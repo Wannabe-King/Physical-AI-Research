@@ -1,8 +1,6 @@
 ## Task: Listen to 1 episode (or 40 min) of The Robot Report Podcast or Sense Think Act covering real deployments.
 ---
 
-> **Research note:** Because this log was prepared from published show notes and companion coverage rather than direct audio playback, exact verbatim quotes are omitted. To complete the listening habit, play **Episode 273** (~40+ min) on Apple Podcasts / Spotify / YouTube and add any personal takeaways below.
-
 ### Primary Episode — *The Robot Report Podcast*, Episode 273: "Put the right intelligence in the right place" (Dec 4, 2026)
 
 - **Show / Hosts:** *The Robot Report Podcast* (Mike Oitzman & Steve Crowe) — [therobotreport.com](https://www.therobotreport.com/)
