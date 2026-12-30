@@ -19,7 +19,14 @@
   - Still **2× slower** than factory production pace (~30 vs. 60 parts/hr).
   - Needed human prompts roughly every **20 minutes**, and in the remaining **2%** of cases a human had to physically step in (e.g., part trapped under a container).
   - Requires heavy task-specific post-training data (~400 hours for the sequencing deployment) to push reliability up toward 99%+.
-- **Unfamiliar terms:** Embodied Reasoning (`ER`), Vision-Language-Action (`VLA`), System 0 / 1 / 2 control stack, success detection, long-horizon planning, `post-training`, `inference frequency` (Hz).
+- **Unfamiliar terms:**
+  - **Embodied Reasoning (`ER`):** AI capability to understand 3D physical scenes, spatial relationships, and step-by-step task consequences in the real world (not just text or 2D images).
+  - **Vision-Language-Action (`VLA`):** AI model that takes camera images and language instructions directly and outputs physical robot actions.
+  - **System 0 / 1 / 2 control stack:** Layered architecture splitting fast balance/reflexes (System 0), mid-speed action execution (System 1), and slow reasoning/planning (System 2).
+  - **Success detection:** A model's ability to check its camera/sensor feed and verify whether a step (like grasping a part) actually succeeded before moving on.
+  - **Long-horizon planning:** Breaking a multi-step job lasting seconds or minutes into a sequence of smaller actions while adapting if steps fail.
+  - **Post-training:** Further training/fine-tuning a general pre-trained AI model on task-specific data (especially failure cases) to raise reliability on one real job.
+  - **Inference frequency (Hz):** How many times per second a model runs to produce a new decision or action (e.g., 50 Hz = 50 times/sec; ~1/3 Hz = once every ~3 sec).
 
 ---
 
@@ -44,7 +51,13 @@
   - Remote assistance still depends on reliable, low-latency connectivity and trained human operators.
   - Because humans only *advise* (never directly steer), some weird physical situations still require an on-site field team or roadside rescue.
   - **Bonus note vs. Agility Arc:** Waymo's Control Room is tightly built for its *own* vehicles (vertical integration), just like Agility Arc is built for Digit at GXO (monitoring fleet health, charging, WMS/WES integration, conveyors, and remote troubleshooting). A key open question for later weeks: *how much room is there for independent, robot-agnostic Control Room startups (like InOrbit or Formant)?*
-- **Unfamiliar terms:** Minimal Risk Condition (`MRC`), Remote Assistance (`RA`) vs. direct `teleoperation`, Event Response Team (`ERT`), one-way latency, `WMS` / `WES` (Warehouse Management / Execution System), `RobOps`.
+- **Unfamiliar terms:**
+  - **Minimal Risk Condition (`MRC`):** Safe fallback state an autonomous machine enters when stuck (e.g., pulling over and stopping smoothly) until it is cleared to proceed.
+  - **Remote Assistance (`RA`) vs. direct `teleoperation`:** In RA, a human only gives high-level advice or path confirmation while the machine drives itself; in direct teleoperation, the human manually steers/controls it in real time.
+  - **Event Response Team (`ERT`):** Specialized support team handling rare high-stakes events (e.g., crashes, emergency responders, towing) rather than routine routing questions.
+  - **One-way latency:** Time it takes for data (video/sensor snippet or command) to travel one direction over the network between the robot and remote operator (measured in milliseconds).
+  - **`WMS` / `WES` (Warehouse Management / Execution System):** Warehouse software tracking inventory/orders (WMS) and coordinating real-time tasks across conveyors, people, and robots (WES).
+  - **`RobOps` (Robotics Operations):** Ongoing operational work of monitoring, troubleshooting, updating, and supporting deployed robot fleets day to day (like DevOps for physical machines).
 
 ---
 

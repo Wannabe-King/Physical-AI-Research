@@ -34,7 +34,17 @@
 ---
 
 ### Unfamiliar Terms
-- `AMR(Autonomus Mobile Robotics)`, `deterministic control`, `real-time determinism`, `safety certification`, `lifecycle management`, `edge compute`, `OpenVINO`, `judicial liquidation`, `burn rate / unit economics`, `learning by demonstration`, `WebRTC`.
+- **`AMR` (Autonomous Mobile Robot):** Wheeled robot that navigates around people and obstacles on its own using onboard sensors, without needing fixed floor tracks or magnetic tape.
+- **Deterministic control:** Traditional control logic that behaves the exact same predictable way every time for a given input — reliable and easy to certify, but brittle when anything unexpected happens.
+- **Real-time determinism:** Guaranteeing a control system finishes each calculation and responds within a strict millisecond deadline every single cycle (essential for balance and safety).
+- **Safety certification:** Formal testing and regulatory sign-off (e.g., ISO standards) proving a robot won't injure workers or damage equipment under known failure modes.
+- **Lifecycle management:** Keeping a deployed robot working reliably over years — covering installation, software/security updates, calibration, maintenance, and decommissioning.
+- **Edge compute:** On-site computers (inside the robot or a local facility server) running AI inference locally for low latency and reliability when cloud internet drops.
+- **`OpenVINO`:** Intel's open-source toolkit for optimizing and running AI models efficiently on Intel CPUs, GPUs, and edge hardware.
+- **Judicial liquidation:** Court-supervised process of shutting down an insolvent company and selling off its assets to pay creditors (when rescue or acquisition fails).
+- **Burn rate / unit economics:** Burn rate = how much cash a company loses per month; unit economics = whether the company makes or loses money on each individual robot sold or deployed.
+- **Learning by demonstration:** Training a robot by having a human perform or teleoperate a task while the robot records sensor inputs and actions to imitate later.
+- **`WebRTC`:** Open standard for ultra-low-latency live video, audio, and data streaming over the web — commonly used for robot remote monitoring and teleoperation feeds.
 
 ---
 

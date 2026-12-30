@@ -10,7 +10,9 @@
 - **Scale / proof it's real:** First deployed in late 2023; moved more than 100,000 totes at the Flowery Branch site. Agility reports over 65,000 hours of real-world operation overall and runs Digit on its **Agility Arc** cloud fleet management platform.
 - **Evidence Tier:** T1 (real tote counts + signed multi-site expansion) + T3 (Agility's self-reported 65,000 hrs / Agility Arc marketing claims).
 - **Any catch or limit mentioned?** Production usecase is limited and broader humanoid implementations are still largely in pilot phases as they work toward full return on investment.
-- **Unfamiliar terms:** Robotics-as-a-service (RaaS), Fleet management
+- **Unfamiliar terms:**
+  - **Robotics-as-a-Service (RaaS):** Subscription/rental pricing model where a customer pays a recurring fee per robot (or per hour/task) instead of buying the hardware upfront.
+  - **Fleet management:** Software that monitors, schedules, dispatches, and maintains multiple robots operating together at a site.
 
 ### 2. Agility's Digit Humonoid — Automotive Manufacturing
 
@@ -20,7 +22,9 @@
 - **Scale / proof it's real:** TMMC, after a successful year-long pilot(with 3 Digits) said it will be deploy 7 more Digits.
 - **Evidence Tier:** T1 (hard deployment data/buyer quote)
 - **Any catch or limit mentioned?** Very Small Scale deployment only 3(pilot) + 7(new deployed)
-- **Unfamiliar terms:** Cooperatively safe humanoid robot , Continually learn tasks and Adaption to new workflows
+- **Unfamiliar terms:**
+  - **Cooperatively safe humanoid robot:** A humanoid designed with force limits, sensors, and safety controls to work directly near humans without physical cages.
+  - **Continual learning (adapting to new workflows):** Updating a robot to handle new tasks or site changes without reprogramming everything or retraining from scratch.
 
 ### 3. Boston Dynamics Atlas — Automotive
 
@@ -47,7 +51,20 @@
 
     In practice, however, the real cost of deploying a new application includes many other factors, like figuring out how to work with a new customer’s IT department to integrate with the factory network, or working with the legal team to satisfy data privacy and security requirements. Those things take much longer. We benefit from having other products, Spot and Stretch, that have already addressed those deployment challenges with many customers. 
 
-- **Unfamiliar terms:** Sequencing job, Reinforcement-learning whole-body controller(System 0), unified manipulation-and-locomotion single-action model(System 1), reasoning planner (System 2) , Success-Starvation paradox, steerability, compositionality, and regression testing, Types of interventions(remote vs manual), Robotics Metaplant Application Center (RMAC), Pause system, Data Collection Operations, Teleoperation interventions
+- **Unfamiliar terms:**
+  - **Sequencing job (parts sequencing):** Sorting and placing vehicle parts in the exact order needed on an assembly line so each car gets the right part at the right time.
+  - **Reinforcement-learning whole-body controller (System 0):** Fast (~50 Hz) low-level controller trained by trial and error that handles balance, foot placement, and motor reflexes.
+  - **Unified manipulation-and-locomotion action model (System 1):** Mid-level (~5 Hz) model that coordinates arm/hand movements and walking together as one combined action instead of separate modules.
+  - **Reasoning planner (System 2):** Slow (~1/3 Hz) high-level AI model that plans multi-step tasks, checks progress, and decides how to recover when something goes wrong.
+  - **Success-starvation paradox:** When a robot succeeds most of the time, it stops generating enough rare failure examples needed to train out the last few percent of errors.
+  - **Steerability:** Ability for operators or planners to guide or correct a robot's behavior mid-task (e.g., via prompts or rules) without retraining the model.
+  - **Compositionality:** Combining smaller learned skills (pick, walk, place) into new longer tasks without collecting brand-new data for every combination.
+  - **Regression testing:** Re-running standard checks after a model or software update to make sure fixing one issue didn't break tasks that already worked.
+  - **Remote vs. manual intervention:** Remote = a human sends instructions or steps in via a screen/network; manual = a human physically walks up to reset the robot or clear the part.
+  - **Robotics Metaplant Application Center (RMAC):** Hyundai and Boston Dynamics' dedicated training and data-collection facility for testing robots on realistic factory tasks before live deployment.
+  - **Pause system:** Safety/workflow mechanism allowing the robot or operator to safely halt a task and hold position until an issue is cleared.
+  - **Data Collection Operations:** Dedicated teams and setups that systematically record real-world robot demonstrations (often via teleoperation) to train and evaluate AI models.
+  - **Teleoperation interventions:** Moments when a human operator temporarily controls the robot remotely to get it unstuck or finish a step it couldn't complete autonomously.
 
 
 ### 4. Robotic Adoption
@@ -65,6 +82,14 @@
     7. Universal Robots unveils Gen 7, a redesigned cobot platform built around greater computing power, tool-flange connectivity, sensor integration, support for AI-assisted applications and safe deployments. https://www.universal-robots.com/news-and-media/news-center/universal-robots-unveils-gen-7-new-platform-industrial-automation-physical-ai/
     8. In Rajasthan, India, women(between 20,000 and 30,000 people) are being paid to record household activities(cooking, cleaning and folding clothes) from cameras worn on their heads, according to an investigation by Decode.
 - **Evidence Tier:** T1 (hard deployment data/buyer quote) and T3 (vendor PR only)
-- **Unfamiliar terms:** Tool Flange, Core controller, Robot Operating System, Teach Pendant, Control Box, Physical AI Ecosystem(Like Gen 7 by Universal Robots)
-    1. Distributive fairness concerns whether the robot’s decision or its consequences appear fair.
-    2. Informational fairness concerns whether the robot provides an adequate explanation for that decision.
+- **Unfamiliar terms:**
+  - **Tool flange:** Standardized mounting plate at the end of a robot arm where grippers, cameras, or tools bolt on (often routing power and data).
+  - **Core controller:** Main computer inside a robot that turns commands into real-time joint movements and enforces safety limits.
+  - **Robot Operating System (ROS / ROS 2):** Widely used open-source robotics software framework (middleware) connecting sensors, controllers, and AI — not a traditional OS like Windows or Linux.
+  - **Teach pendant:** Handheld touchscreen/controller technicians use on the factory floor to jog a robot arm, record waypoints, or troubleshoot errors.
+  - **Control box:** Protective cabinet wired to a robot arm housing power supplies, motor drives, I/O connections, and the core controller.
+  - **Physical AI Ecosystem (e.g., UR Gen 7):** A platform bundling upgraded robot hardware, onboard compute, sensors, and developer interfaces so third-party AI apps can plug in more easily.
+  - **Cobot (collaborative robot):** Robot arm designed to work safely beside human workers (typically force-limited, smaller, and easier to re-task than caged industrial arms).
+  - **IFR (International Federation of Robotics):** Global industry association that publishes widely cited annual industrial robot installation statistics.
+  1. Distributive fairness concerns whether the robot’s decision or its consequences appear fair.
+  2. Informational fairness concerns whether the robot provides an adequate explanation for that decision.
