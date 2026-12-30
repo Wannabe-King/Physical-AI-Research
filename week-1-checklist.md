@@ -13,9 +13,9 @@
   - [x] **Priyanshu:** Listen to 1 episode (or 40 min) of *The Robot Report Podcast* or *Sense Think Act* covering real deployments.
   - [x] **Sync:** List 3 clues that separate a working product from a staged demo.
 - **Day 4 — Player Landscape & Early Failure Signals**
-  - [ ] **Ritesh:** Map 3–4 notable companies in each player bucket (robot makers, chip/platform giants, AI brain labs, software/control-room startups).
-  - [ ] **Priyanshu:** Search `"why robotics startups fail"` / `"robotics startup postmortem"`; read 2–3 failure stories and list root causes.
-  - [ ] **Sync:** Compare big-player dominance vs. common startup traps.
+  - [x] **Ritesh:** Map 3–4 notable companies in each player bucket (robot makers, chip/platform giants, AI brain labs, software/control-room startups).
+  - [x] **Priyanshu:** Search `"why robotics startups fail"` / `"robotics startup postmortem"`; read 2–3 failure stories and list root causes.
+  - [x] **Sync:** Compare big-player dominance vs. common startup traps.
 - **Day 5 — Week 1 Synthesis**
   - [ ] **Ritesh:** Clean up shared glossary to 15–20 crisp plain-English entries.
   - [ ] **Priyanshu:** Draft half-page `"Physical AI in 5 minutes"` summary from Days 1–4 logs.
