@@ -1,4 +1,4 @@
-## Day 5 — Ritesh: Physical AI Glossary
+## Day 5 — Physical AI Glossary
 
 ## Task: Clean up shared glossary to 15–20 crisp plain-English entries.
 
