@@ -17,6 +17,6 @@
   - [x] **Priyanshu:** Search `"why robotics startups fail"` / `"robotics startup postmortem"`; read 2–3 failure stories and list root causes.
   - [x] **Sync:** Compare big-player dominance vs. common startup traps.
 - **Day 5 — Week 1 Synthesis**
-  - [ ] **Ritesh:** Clean up shared glossary to 15–20 crisp plain-English entries.
-  - [ ] **Priyanshu:** Draft half-page `"Physical AI in 5 minutes"` summary from Days 1–4 logs.
-  - [ ] **Sync:** Review both outputs, verify Week 1 checklist is met, lock Week 2 industry assignments.
+  - [x] **Ritesh:** Clean up shared glossary to 15–20 crisp plain-English entries.
+  - [x] **Priyanshu:** Draft half-page `"Physical AI in 5 minutes"` summary from Days 1–4 logs.
+  - [x] **Sync:** Review both outputs, verify Week 1 checklist is met, lock Week 2 industry assignments.
