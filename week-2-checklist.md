@@ -5,7 +5,7 @@
 
 - **Day 6 — Warehouses/Delivery & Factories**
   - [ ] **Ritesh:** Research **warehouses & delivery** (AMRs, pick/stow, trailer unloading, sidewalk/drone delivery); note 2 paying deployments, what machines do all day, and 1 catch/limit each.
-  - [ ] **Priyanshu:** Research **factories / manufacturing** (auto assembly, electronics, cobots, humanoids); note 2 paying deployments, what machines do all day, and 1 catch/limit each.
+  - [x] **Priyanshu:** Research **factories / manufacturing** (auto assembly, electronics, cobots, humanoids); note 2 paying deployments, what machines do all day, and 1 catch/limit each.
   - [ ] **Sync:** Compare maturity and scale; provisionally rank both `Real Today` / `Early Test` / `Mostly Hype` and note where fleet/software tools show up.
 - **Day 7 — Energy/Inspection & Healthcare/Eldercare**
   - [ ] **Ritesh:** Research **energy & industrial inspection** (power plants, oil & gas, utilities, quadrupeds/drones/crawlers); note 2 real deployments (beyond Week 1 Day 3 where possible), day-to-day job, and who buys.
